@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Empatia - Destaques</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- A tag <section> define uma seção temática no documento. 
+         O atributo 'aria-labelledby' liga a seção ao seu título, ajudando leitores de tela. -->
+    <section class="secao-destaques" aria-labelledby="titulo-destaques">
+        
+        <!-- O <h2> representa o título de segundo nível, fundamental para a hierarquia da página -->
+        <h2 id="titulo-destaques">Entendendo a Empatia</h2>
+
+        <!-- Uma <div> atuando como container para aplicarmos o Flexbox no CSS -->
+        <div class="container-cartoes">
+
+            <!-- A tag <article> é usada para conteúdos independentes e auto-contidos.
+                 Se tirarmos esse cartão da página, ele ainda fará sentido sozinho. -->
+            <article class="cartao">
+                <!-- <h3> indica o subtítulo do cartão -->
+                <h3>O que é ser empático?</h3>
+                <!-- <p> é a tag de parágrafo estruturando o texto -->
+                <p>Ser empático é desenvolver a capacidade de se colocar no lugar do outro, compreendendo seus sentimentos e perspectivas sem julgamentos.</p>
+            </article>
+
+            <article class="cartao">
+                <h3>A Importância da Empatia</h3>
+                <p>Em um mundo diverso, a empatia é fundamental. Ela reduz conflitos, fortalece conexões verdadeiras e promove um ambiente de respeito mútuo em todas as situações.</p>
+            </article>
+
+            <article class="cartao">
+                <h3>Como Ajudar?</h3>
+                <p>Pequenas ações diárias fazem a diferença. Ouvir ativamente, oferecer apoio prático e validar as emoções de quem passa por um momento difícil transforma realidades.</p>
+                <!-- A tag <a> cria um link (âncora) para direcionar o usuário a outra página ou seção -->
+                <a href="#pagina-ajuda" class="btn-ajudar">Saiba como ajudar na prática</a>
+            </article>
+
+        </div>
+        
+    </section>
+
+</body>
+</html>
